@@ -1,3 +1,11 @@
+🌐 Live Demo
+
+🚧 Coming Soon! Website deployment in progress.
+
+💻 Source Code
+
+"View Source Code" (https://child-care-bridge.vercel.app/)
+
 # Child Care Bridge
 
 A full-stack application for child care support, therapy, AI screening, product discovery, and family wellness management.
